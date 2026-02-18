@@ -97,3 +97,8 @@ Migrate the VB6 Inventory Management System to a modern **Angular 19** web appli
 - **Security:** JWT authentication, HTTPS, input sanitization
 - **Maintainability:** TypeScript, component-based architecture, automated testing
 - **CI/CD:** Automated build, test, and deployment pipeline
+
+## Jira Tracking
+
+- **Requirement Spec:** [VAD-4](https://saurabhksinha900.atlassian.net/browse/VAD-4) — *VB6 Baseline & Modernization Requirement Spec*
+- **Gate Policy:** No SDLC step proceeds until VAD-4 status = **Approved**
